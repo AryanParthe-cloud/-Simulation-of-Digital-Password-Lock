@@ -30,7 +30,10 @@ NOT gates sit on B and E (the bits that must be 0). Five cascaded AND gates comb
 | any other 63 combinations | | | | | | 0 | 1 |
 
 ## Run it
-Open `index.html` in a browser.
+Open `Digital Password lock.html` in a browser.(for Animated Simulation)
+Import ` Digital Password Lock-Circuit Diagram.cv` in CircuitVerse Website.(original circuit)
+
+
 
 
 ## Tools
